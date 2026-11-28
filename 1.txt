@@ -1,18 +1,8 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.devcdn.icu:443?path=%2Fstream%2Fsegment%2F3078a41dd7eb%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=a58n97qm.devcdn.icu&type=ws&allowInsecure=0&sni=a58n97qm.devcdn.icu&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.devcdn.icu:443?path=%2Fstream%2Fsegment%2F3078a41dd7eb%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=a58n97qm.devcdn.icu&type=ws&allowInsecure=0&sni=a58n97qm.devcdn.icu&fp=ios#🇩🇪 Германия | viarvpn_free.t.me
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.devcdn.icu:443?path=%2Fstream%2Fsegment%2F3078a41dd7eb%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=a58n97qm.devcdn.icu&type=ws&allowInsecure=0&sni=a58n97qm.devcdn.icu&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.devcdn.icu:443?path=%2Fstream%2Fsegment%2F3078a41dd7eb%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=a58n97qm.devcdn.icu&type=ws&allowInsecure=0&sni=a58n97qm.devcdn.icu&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@45.146.166.64:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=android#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@45.146.166.64:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=chrome#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@45.146.166.64:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@45.146.166.64:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@46.173.26.242:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@46.173.26.242:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@46.173.26.242:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
-vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@46.173.26.242:2083?security=tls&sni=cdn.mornismp.ru&alpn=h2&type=xhttp&path=%2Ftransport%2Fxhttp&mode=auto&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
-vless://c508d13b-b4fe-41cc-8242-56ad2d7ca576@apiws.wytys.ru:443?path=%2Fnl7ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=apiws.wytys.ru&type=ws&allowInsecure=0&sni=apiws.wytys.ru&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://c508d13b-b4fe-41cc-8242-56ad2d7ca576@apiws.wytys.ru:443?path=%2Fnl7ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=apiws.wytys.ru&type=ws&allowInsecure=0&sni=apiws.wytys.ru&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://c508d13b-b4fe-41cc-8242-56ad2d7ca576@apiws.wytys.ru:443?path=%2Fnl7ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=apiws.wytys.ru&type=ws&allowInsecure=0&sni=apiws.wytys.ru&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://c508d13b-b4fe-41cc-8242-56ad2d7ca576@apiws.wytys.ru:443?path=%2Fnl7ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=apiws.wytys.ru&type=ws&allowInsecure=0&sni=apiws.wytys.ru&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://59053de5-a704-4cd5-b595-4298745f1fe4@188.225.74.36:443?encryption=none&type=grpc&security=tls&sni=kk-22542220.testkknegr.online&alpn=h2&serviceName=vlgrpc&fp=chrome#🇩🇪 Германия | viarvpn_free.t.me
+vless://59053de5-a704-4cd5-b595-4298745f1fe4@188.225.74.36:443?encryption=none&type=grpc&security=tls&sni=kk-22542220.testkknegr.online&alpn=h2&serviceName=vlgrpc&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
+vless://59053de5-a704-4cd5-b595-4298745f1fe4@188.225.74.36:443?encryption=none&type=grpc&security=tls&sni=kk-22542220.testkknegr.online&alpn=h2&serviceName=vlgrpc&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
+vless://59053de5-a704-4cd5-b595-4298745f1fe4@188.225.74.36:443?encryption=none&type=grpc&security=tls&sni=kk-22542220.testkknegr.online&alpn=h2&serviceName=vlgrpc&fp=ios#🇩🇪 Германия | viarvpn_free.t.me
+vless://59053de5-a704-4cd5-b595-4298745f1fe4@188.225.74.36:443?encryption=none&type=grpc&security=tls&sni=kk-22542220.testkknegr.online&alpn=h2&serviceName=vlgrpc&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
+vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws#🇳🇱 Нидерланды | viarvpn_free.t.me
