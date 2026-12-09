@@ -1,16 +1,5 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186820.sirius.com.de&alpn=h2&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186820.sirius.com.de&alpn=h2&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186784.sirius.com.de&alpn=h2&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186784.sirius.com.de&alpn=h2&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186784.sirius.com.de&alpn=h2&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186784.sirius.com.de&alpn=h2&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186820.sirius.com.de&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186820.sirius.com.de&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186820.sirius.com.de&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186820.sirius.com.de&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186784.sirius.com.de&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186784.sirius.com.de&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186784.sirius.com.de&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?security=tls&flow=xtls-rprx-vision&sni=api-v1-6b186784.sirius.com.de&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me

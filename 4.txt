@@ -1,16 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=firefox#Other | viarvpn_free.t.me
-vless://b69cf773-da16-486e-afce-a45b94f998b3@45.139.184.183:8443?encryption=none&host=senflarelink-node-2ott2x.pages.dev&path=%2Fflow%3D&security=tls&sni=senflarelink-node-2ott2x.pages.dev&type=ws&fp=chrome#Other | viarvpn_free.t.me
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.93.211.164:8443?encryption=none&security=tls&sni=senflarelink-node-4ov84o.pages.dev&type=ws&path=%2Fflow%3D&host=senflarelink-node-4ov84o.pages.dev&fp=firefox#Other | viarvpn_free.t.me
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.93.211.164:8443?encryption=none&security=tls&sni=senflarelink-node-4ov84o.pages.dev&type=ws&path=%2Fflow%3D&host=senflarelink-node-4ov84o.pages.dev&fp=ios#Other | viarvpn_free.t.me
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.93.211.164:8443?encryption=none&security=tls&sni=senflarelink-node-4ov84o.pages.dev&type=ws&path=%2Fflow%3D&host=senflarelink-node-4ov84o.pages.dev&fp=qq#Other | viarvpn_free.t.me
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.93.211.164:8443?encryption=none&security=tls&sni=senflarelink-node-4ov84o.pages.dev&type=ws&path=%2Fflow%3D&host=senflarelink-node-4ov84o.pages.dev&fp=safari#Other | viarvpn_free.t.me
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=chrome#Other | viarvpn_free.t.me
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=edge#Other | viarvpn_free.t.me
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=firefox#Other | viarvpn_free.t.me
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=ios#Other | viarvpn_free.t.me
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=qq#Other | viarvpn_free.t.me
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=safari#Other | viarvpn_free.t.me
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@45.139.184.183:2053?encryption=none&security=tls&sni=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&type=ws&path=%2F&host=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&fp=chrome#Other | viarvpn_free.t.me
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@45.139.184.183:2053?encryption=none&security=tls&sni=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&type=ws&path=%2F&host=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&fp=firefox#Other | viarvpn_free.t.me
+vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.244:9446?security=reality&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none&type=tcp&fp=qq#Other | viarvpn_free.t.me
+vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.244:9446?security=reality&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none&type=tcp&fp=safari#Other | viarvpn_free.t.me

@@ -1,16 +1,5 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=grpc&sni=png.createsomepictures.online&type=grpc&fp=android#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=grpc&sni=png.createsomepictures.online&type=grpc&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=grpc&sni=png.createsomepictures.online&type=grpc&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=grpc&sni=png.createsomepictures.online&type=grpc&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=android#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
-vless://0b3f63ee-c1ba-4832-96b8-92a526c53bb5@37.9.4.138:443?type=grpc&security=tls&sni=png.createsomepictures.online&mode=gun&serviceName=grpc&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
-vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=android#🇩🇪 Германия | viarvpn_free.t.me
-vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=chrome#🇩🇪 Германия | viarvpn_free.t.me
-vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
-vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186820.sirius.com.de&alpn=h2&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186820.sirius.com.de&alpn=h2&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
