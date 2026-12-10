@@ -1,5 +1,9 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?security=tls&sni=games.tumbler.help&alpn=h2&type=xhttp&host=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&mode=auto&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?type=xhttp&security=tls&sni=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&host=games.tumbler.help&mode=auto&fp=android#🇵🇱 Польша | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?type=xhttp&security=tls&sni=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&host=games.tumbler.help&mode=auto&fp=edge#🇵🇱 Польша | viarvpn_free.t.me

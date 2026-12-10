@@ -1,5 +1,9 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.244:9446?security=reality&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none&type=tcp&fp=android#Other | viarvpn_free.t.me
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.244:9446?security=reality&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none&type=tcp&fp=firefox#Other | viarvpn_free.t.me
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.244:9446?security=reality&sni=a.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none&type=tcp&fp=ios#Other | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?type=xhttp&security=tls&sni=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&host=games.tumbler.help&mode=auto&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?type=xhttp&security=tls&sni=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&host=games.tumbler.help&mode=auto&fp=ios#🇵🇱 Польша | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?type=xhttp&security=tls&sni=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&host=games.tumbler.help&mode=auto&fp=safari#🇵🇱 Польша | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?security=tls&sni=games.tumbler.help&alpn=h2&type=xhttp&host=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&mode=auto&fp=android#Other | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?security=tls&sni=games.tumbler.help&alpn=h2&type=xhttp&host=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&mode=auto&fp=ios#Other | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?security=tls&sni=games.tumbler.help&alpn=h2&type=xhttp&host=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&mode=auto&fp=qq#Other | viarvpn_free.t.me
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@200.169.185.26:443?security=tls&sni=games.tumbler.help&alpn=h2&type=xhttp&host=games.tumbler.help&path=%2Fstatic%2Fchunk%2Fe18c6d35&mode=auto&fp=safari#Other | viarvpn_free.t.me
