@@ -1,4 +1,8 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@87.228.33.106:443?alpn=http%2F1.1&encryption=none&host=rmjadz.tffee.com&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&security=tls&sni=rmjadz.tffee.com&type=ws&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
-vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@87.228.33.106:443?alpn=http%2F1.1&encryption=none&host=rmjadz.tffee.com&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&security=tls&sni=rmjadz.tffee.com&type=ws&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?type=ws&security=tls&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&host=45.9.24.170&alpn=http%2F1.1&allowInsecure=0&insecure=0&fp=edge#🇵🇱 Польша | viarvpn_free.t.me
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?type=ws&security=tls&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&host=45.9.24.170&alpn=http%2F1.1&allowInsecure=0&insecure=0&fp=ios#🇵🇱 Польша | viarvpn_free.t.me
+vless://281844a4-96f5-4f1d-ba29-60928417bd07@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#🇫🇷 Франция | viarvpn_free.t.me
+vless://281844a4-96f5-4f1d-ba29-60928417bd07@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#🇫🇷 Франция | viarvpn_free.t.me
+vless://281844a4-96f5-4f1d-ba29-60928417bd07@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#🇫🇷 Франция | viarvpn_free.t.me
+vless://281844a4-96f5-4f1d-ba29-60928417bd07@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#🇫🇷 Франция | viarvpn_free.t.me

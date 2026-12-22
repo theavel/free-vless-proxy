@@ -1,18 +1,8 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=safari#Other | viarvpn_free.t.me
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=safari#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?security=tls&flow=xtls-rprx-vision&sni=entry20.hagrid-connected.com&fp=chrome#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?security=tls&flow=xtls-rprx-vision&sni=entry20.hagrid-connected.com&fp=safari#Other | viarvpn_free.t.me
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=android#Other | viarvpn_free.t.me
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=chrome#Other | viarvpn_free.t.me
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=edge#Other | viarvpn_free.t.me
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=edge#Other | viarvpn_free.t.me
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=firefox#Other | viarvpn_free.t.me
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=qq#Other | viarvpn_free.t.me
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=firefox#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=edge#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?security=tls&flow=xtls-rprx-vision&sni=entry20.hagrid-connected.com&fp=firefox#Other | viarvpn_free.t.me
-vless://de31cdec-e392-4e93-a174-c505666a587a@46.173.18.211:443?flow=xtls-rprx-vision&security=reality&sni=video-cache.stream-book.com&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=safari#Other | viarvpn_free.t.me
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?encryption=none&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&type=xhttp&path=%2F&host=cdn.study.golangwikito.cfd&mode=packet-up&fp=qq#Other | viarvpn_free.t.me
+vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=android#Other | viarvpn_free.t.me
+vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=chrome#Other | viarvpn_free.t.me
+vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=edge#Other | viarvpn_free.t.me
+vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=firefox#Other | viarvpn_free.t.me
+vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=qq#Other | viarvpn_free.t.me
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?type=ws&security=tls&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&host=45.9.24.170&alpn=http%2F1.1&allowInsecure=0&insecure=0&fp=safari#Other | viarvpn_free.t.me
