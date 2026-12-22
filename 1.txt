@@ -1,8 +1,14 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?encryption=none&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-1-707.mirra.now&type=grpc&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?encryption=none&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-1-707.mirra.now&type=grpc&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?encryption=none&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-1-707.mirra.now&type=grpc&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?encryption=none&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-1-707.mirra.now&type=grpc&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?encryption=none&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-1-707.mirra.now&type=grpc&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?encryption=none&security=tls&serviceName=VideoRenderer&sni=renderer-bridge-1-707.mirra.now&type=grpc&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge#🇳🇴 Норвегия | viarvpn_free.t.me
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
