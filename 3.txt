@@ -1,10 +1,3 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://6c19128b-a928-4c18-a692-9f6d08c35c48@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=chrome#🇫🇮 Финляндия | viarvpn_free.t.me
-vless://6c19128b-a928-4c18-a692-9f6d08c35c48@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=firefox#🇫🇮 Финляндия | viarvpn_free.t.me
-vless://6c19128b-a928-4c18-a692-9f6d08c35c48@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=ios#🇫🇮 Финляндия | viarvpn_free.t.me
-vless://6c19128b-a928-4c18-a692-9f6d08c35c48@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=qq#🇫🇮 Финляндия | viarvpn_free.t.me
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=safari#🇳🇴 Норвегия | viarvpn_free.t.me
