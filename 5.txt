@@ -1,11 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=qq#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@185.186.140.201:443?encryption=none&security=tls&sni=nl146.tcpdoor.net&type=xhttp&path=%2F5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=android#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@185.186.140.201:443?encryption=none&security=tls&sni=nl146.tcpdoor.net&type=xhttp&path=%2F5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=firefox#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&allowInsecure=0&fp=chrome#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&allowInsecure=0&fp=firefox#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&allowInsecure=0&fp=ios#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&allowInsecure=0&fp=qq#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&allowInsecure=0&fp=safari#Other | viarvpn_free.t.me
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?type=xhttp&security=tls&sni=nl146.tcpdoor.net&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=android#Other | viarvpn_free.t.me
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#Other | viarvpn_free.t.me
