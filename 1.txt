@@ -1,13 +1,7 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://0428e027-7b01-46c2-ab73-eecf28b25813@66.90.90.10:443?encryption=none&type=xhttp&security=tls&sni=0428e027.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://0428e027-7b01-46c2-ab73-eecf28b25813@66.90.90.10:443?encryption=none&type=xhttp&security=tls&sni=0428e027.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://0428e027-7b01-46c2-ab73-eecf28b25813@66.90.90.10:443?encryption=none&type=xhttp&security=tls&sni=0428e027.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://0428e027-7b01-46c2-ab73-eecf28b25813@66.90.90.10:443?encryption=none&type=xhttp&security=tls&sni=0428e027.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://0428e027-7b01-46c2-ab73-eecf28b25813@66.90.90.10:443?encryption=none&type=xhttp&security=tls&sni=0428e027.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=qq#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=android#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=chrome#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=edge#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://833d7398-4ba5-41fd-bc1e-480e85ed0d51@visladata.top:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=visladata.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
+vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-14-1g.whitenw.net:10454?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-14-1g.whitenw.net:10454?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-14-1g.whitenw.net:10454?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-14-1g.whitenw.net:10454?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-14-1g.whitenw.net:10454?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=onf.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me

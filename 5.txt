@@ -1,13 +1,7 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://833d7398-4ba5-41fd-bc1e-480e85ed0d51@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=safari#🇫🇷 Франция | viarvpn_free.t.me
-vless://cb89fb81-3038-0001-b0f1-8ec3840dc489@russianresell.bond:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=russianresell.bond&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=chrome#Other | viarvpn_free.t.me
-vless://cb89fb81-3038-0001-b0f1-8ec3840dc489@russianresell.bond:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=russianresell.bond&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=edge#Other | viarvpn_free.t.me
-vless://cb89fb81-3038-0001-b0f1-8ec3840dc489@russianresell.bond:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=russianresell.bond&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=firefox#Other | viarvpn_free.t.me
-vless://cb89fb81-3038-0001-b0f1-8ec3840dc489@russianresell.bond:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=russianresell.bond&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=qq#Other | viarvpn_free.t.me
-vless://cb89fb81-3038-0001-b0f1-8ec3840dc489@russianresell.bond:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=russianresell.bond&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=safari#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=android#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=chrome#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=edge#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=safari#Other | viarvpn_free.t.me
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox#Other | viarvpn_free.t.me
+vless://0464cd00-392d-4c5e-8fbc-f11b28110892@194.226.1.242:443?flow=xtls-rprx-vision&security=reality&sni=ru06.importekb.ru&pbk=xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg&fp=android#Other | viarvpn_free.t.me
+vless://0464cd00-392d-4c5e-8fbc-f11b28110892@194.226.1.242:443?flow=xtls-rprx-vision&security=reality&sni=ru06.importekb.ru&pbk=xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg&fp=firefox#Other | viarvpn_free.t.me
+vless://0464cd00-392d-4c5e-8fbc-f11b28110892@194.226.1.242:443?flow=xtls-rprx-vision&security=reality&sni=ru06.importekb.ru&pbk=xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg&fp=ios#Other | viarvpn_free.t.me
+vless://0464cd00-392d-4c5e-8fbc-f11b28110892@194.226.1.242:443?flow=xtls-rprx-vision&security=reality&sni=ru06.importekb.ru&pbk=xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg&fp=qq#Other | viarvpn_free.t.me
+vless://0464cd00-392d-4c5e-8fbc-f11b28110892@194.226.1.242:443?flow=xtls-rprx-vision&security=reality&sni=ru06.importekb.ru&pbk=xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg&fp=safari#Other | viarvpn_free.t.me
