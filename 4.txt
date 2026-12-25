@@ -1,14 +1,8 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=qq#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=safari#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=android#🇵🇱 Польша | viarvpn_free.t.me
 vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=edge#🇵🇱 Польша | viarvpn_free.t.me
 vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=ios#🇵🇱 Польша | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=android#🇵🇱 Польша | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=qq#🇵🇱 Польша | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=safari#🇵🇱 Польша | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
 vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=safari#🇵🇱 Польша | viarvpn_free.t.me
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=ios#🇵🇱 Польша | viarvpn_free.t.me
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=android#🇵🇱 Польша | viarvpn_free.t.me
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=android#Other | viarvpn_free.t.me
