@@ -1,4 +1,14 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#Other | viarvpn_free.t.me
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=edge#🇵🇱 Польша | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@189.74.118.22:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=android#🇨🇿 Чехия | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@189.74.118.22:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=chrome#🇨🇿 Чехия | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@189.74.118.22:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=firefox#🇨🇿 Чехия | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@189.74.118.22:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=qq#🇨🇿 Чехия | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@189.74.118.22:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=safari#🇨🇿 Чехия | viarvpn_free.t.me
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge#Other | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@45.128.131.27:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#Other | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@45.128.131.27:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#Other | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@45.128.131.27:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#Other | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@45.128.131.27:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#Other | viarvpn_free.t.me
+vless://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@45.128.131.27:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#Other | viarvpn_free.t.me
