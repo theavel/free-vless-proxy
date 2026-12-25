@@ -1,4 +1,5 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://58499b8f-224e-40ca-85e7-492878cf0a1d@189.74.118.23:443?security=tls&sni=kordivo.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=ios#🇨🇿 Чехия | viarvpn_free.t.me
-vless://58499b8f-224e-40ca-85e7-492878cf0a1d@189.74.118.23:443?security=tls&sni=kordivo.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=qq#🇨🇿 Чехия | viarvpn_free.t.me
+vless://cb624e0d-0706-4bc5-bee6-aac871b7374b@189.74.116.88:443?flow=xtls-rprx-vision&security=reality&sni=vistulamesh.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#🇵🇱 Польша | viarvpn_free.t.me
+vless://cb624e0d-0706-4bc5-bee6-aac871b7374b@189.74.116.88:443?flow=xtls-rprx-vision&security=reality&sni=vistulamesh.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#🇵🇱 Польша | viarvpn_free.t.me
+vless://cb624e0d-0706-4bc5-bee6-aac871b7374b@45.128.131.28:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#Other | viarvpn_free.t.me
