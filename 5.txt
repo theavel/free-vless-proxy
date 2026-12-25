@@ -1,5 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=edge#Other | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=firefox#Other | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=safari#Other | viarvpn_free.t.me
+vless://27c46e5e-7c81-4f6e-bd45-2b10e17fc26e@155.212.168.133:2096?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&fp=ios#Other | viarvpn_free.t.me
+vless://27c46e5e-7c81-4f6e-bd45-2b10e17fc26e@155.212.168.133:2096?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&fp=qq#Other | viarvpn_free.t.me

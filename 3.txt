@@ -1,8 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=android#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=qq#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
+vless://58499b8f-224e-40ca-85e7-492878cf0a1d@189.74.118.23:443?security=tls&sni=kordivo.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=safari#🇨🇿 Чехия | viarvpn_free.t.me
+vless://27c46e5e-7c81-4f6e-bd45-2b10e17fc26e@155.212.168.133:2096?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&fp=android#Other | viarvpn_free.t.me

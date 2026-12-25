@@ -1,8 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=qq#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://58499b8f-224e-40ca-85e7-492878cf0a1d@189.74.118.23:443?security=tls&sni=kordivo.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=ios#🇨🇿 Чехия | viarvpn_free.t.me
+vless://58499b8f-224e-40ca-85e7-492878cf0a1d@189.74.118.23:443?security=tls&sni=kordivo.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=qq#🇨🇿 Чехия | viarvpn_free.t.me
