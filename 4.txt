@@ -1,5 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://cb624e0d-0706-4bc5-bee6-aac871b7374b@45.128.131.28:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#Other | viarvpn_free.t.me
-vless://f3dbae6a-9128-45e7-8769-3357de5b99bc@ru-kz.x8lab.org:443?mode=auto&path=%2Fapi%2Fv1%2Fdata&security=reality&encryption=none&fm=%7B%22quicParams%22%3A%7B%7D%7D&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&type=xhttp&sni=tradingview.com&sid=c44bcdb731f12c41&allowInsecure=0&fp=android#Other | viarvpn_free.t.me
-vless://f3dbae6a-9128-45e7-8769-3357de5b99bc@ru-kz.x8lab.org:443?mode=auto&path=%2Fapi%2Fv1%2Fdata&security=reality&encryption=none&fm=%7B%22quicParams%22%3A%7B%7D%7D&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&type=xhttp&sni=tradingview.com&sid=c44bcdb731f12c41&allowInsecure=0&fp=edge#Other | viarvpn_free.t.me
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=ios#Other | viarvpn_free.t.me
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=qq#Other | viarvpn_free.t.me
