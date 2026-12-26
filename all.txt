@@ -1,2 +1,12 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=chrome#🇫🇷 Франция | viarvpn_free.t.me
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=edge#🇫🇷 Франция | viarvpn_free.t.me
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=firefox#🇫🇷 Франция | viarvpn_free.t.me
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=qq#🇫🇷 Франция | viarvpn_free.t.me
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=safari#🇫🇷 Франция | viarvpn_free.t.me
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=android#🇪🇪 Эстония | viarvpn_free.t.me
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=edge#🇪🇪 Эстония | viarvpn_free.t.me
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=firefox#🇪🇪 Эстония | viarvpn_free.t.me
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=qq#🇪🇪 Эстония | viarvpn_free.t.me
+vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=safari#🇪🇪 Эстония | viarvpn_free.t.me

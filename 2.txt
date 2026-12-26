@@ -1,4 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=safari#🇪🇪 Эстония | viarvpn_free.t.me
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=android#🇪🇪 Эстония | viarvpn_free.t.me
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=firefox#🇫🇷 Франция | viarvpn_free.t.me
+vless://20527ec0-be39-40c4-8f23-e56e4a13aa00@loirepoint.top:443?type=tcp&security=reality&sni=seinepacket.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=qq#🇫🇷 Франция | viarvpn_free.t.me
