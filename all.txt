@@ -1,12 +1,2 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=ios#🇪🇪 Эстония | viarvpn_free.t.me
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=qq#🇪🇪 Эстония | viarvpn_free.t.me
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=safari#🇪🇪 Эстония | viarvpn_free.t.me
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=android#🇪🇪 Эстония | viarvpn_free.t.me
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?path=%2Fmediansk&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=web.max.vapery.ru&type=ws&allowInsecure=0&sni=web.max.vapery.ru&fp=firefox#🇪🇪 Эстония | viarvpn_free.t.me
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=edge#Other | viarvpn_free.t.me
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=ios#Other | viarvpn_free.t.me
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=qq#Other | viarvpn_free.t.me
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=firefox#Other | viarvpn_free.t.me
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@136.234.36.213:443?flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=perdelka.belka.tv&fp=safari#Other | viarvpn_free.t.me
