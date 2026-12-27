@@ -1,8 +1,5 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://8b052727-f424-4507-99b2-c4c2ff59bdf7@176.108.240.74:2055?security=reality&encryption=none&sni=site.ya-go.online&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&sid=5fe09cd60df21c41&type=grpc&serviceName=sonya-grpc&fp=android#Other | viarvpn_free.t.me
-vless://8b052727-f424-4507-99b2-c4c2ff59bdf7@176.108.240.74:2055?security=reality&encryption=none&sni=site.ya-go.online&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&sid=5fe09cd60df21c41&type=grpc&serviceName=sonya-grpc&fp=chrome#Other | viarvpn_free.t.me
-vless://8b052727-f424-4507-99b2-c4c2ff59bdf7@176.108.240.74:2055?security=reality&encryption=none&sni=site.ya-go.online&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&sid=5fe09cd60df21c41&type=grpc&serviceName=sonya-grpc&fp=edge#Other | viarvpn_free.t.me
-vless://8b052727-f424-4507-99b2-c4c2ff59bdf7@176.108.240.74:2055?security=reality&encryption=none&sni=site.ya-go.online&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&sid=5fe09cd60df21c41&type=grpc&serviceName=sonya-grpc&fp=firefox#Other | viarvpn_free.t.me
-vless://8b052727-f424-4507-99b2-c4c2ff59bdf7@176.108.240.74:2055?security=reality&encryption=none&sni=site.ya-go.online&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&sid=5fe09cd60df21c41&type=grpc&serviceName=sonya-grpc&fp=ios#Other | viarvpn_free.t.me
-vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&alpn=h2%2Chttp%2F1.1&fp=edge#Other | viarvpn_free.t.me
+vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=firefox#Other | viarvpn_free.t.me
+vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=ios#Other | viarvpn_free.t.me
+vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=qq#Other | viarvpn_free.t.me

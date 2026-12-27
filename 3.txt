@@ -1,8 +1,5 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=qq#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=safari#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=android#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=safari#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&alpn=h2%2Chttp%2F1.1&fp=safari#Other | viarvpn_free.t.me
+vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@37.139.41.0:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=edge#Other | viarvpn_free.t.me
+vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=chrome#Other | viarvpn_free.t.me
+vless://80f2c605-cc9a-4abc-8b4d-1399ebf6478e@83.166.233.89:443?flow=xtls-rprx-vision&security=reality&sni=netherlands.daugava-analytics.com&pbk=qutyLMnGbWbljzzSZZNAAnMvv-JNq6lD-GxMh33bon8&sid=e19a2a11411fb1fa&fp=edge#Other | viarvpn_free.t.me
