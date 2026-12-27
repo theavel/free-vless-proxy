@@ -1,9 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://b74fc3a6-9e0d-498d-8dec-410f9490af6b@176.108.252.79:443?flow=xtls-rprx-vision&security=reality&sni=storage.zhaopn.xyz&pbk=tlBEmDIt55KpmUh8a3ujFPLMnmKupodFhV_tHdNNkEI&sid=8a575f3dcc41f518&fp=firefox#🇫🇮 Финляндия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=ios#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=chrome#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=edge#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=firefox#🇳🇴 Норвегия | viarvpn_free.t.me
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&fp=qq#🇳🇴 Норвегия | viarvpn_free.t.me
+vless://9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3@5.188.77.162:443?flow=xtls-rprx-vision&security=reality&sni=pptest.userapi.com&pbk=56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o&fp=edge#🇨🇿 Чехия | viarvpn_free.t.me
+vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@sowt-analitics.me:443?type=ws&security=tls&sni=sowt-analitics.me&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9&host=sowt-analitics.me&fp=chrome#Other | viarvpn_free.t.me
