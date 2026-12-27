@@ -1,4 +1,8 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=qq#🇪🇪 Эстония | viarvpn_free.t.me
-vless://028b845e-4c42-42e2-a353-646dd7a614ec@185.86.145.183:11451?security=reality&sni=passport.yandex.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=%2F&mode=auto&extra=null&fp=safari#🇪🇪 Эстония | viarvpn_free.t.me
+vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&alpn=h2%2Chttp%2F1.1&fp=firefox#Other | viarvpn_free.t.me
+vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&alpn=h2%2Chttp%2F1.1&fp=ios#Other | viarvpn_free.t.me
+vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&alpn=h2%2Chttp%2F1.1&fp=qq#Other | viarvpn_free.t.me
+vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&fp=edge#Other | viarvpn_free.t.me
+vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&fp=ios#Other | viarvpn_free.t.me
+vless://2b13caf5-073d-4e98-8026-0c613ad6324e@network.ezhiknet.work:80?type=tcp&security=tls&flow=xtls-rprx-vision&sni=de.drom-buy.help&fp=firefox#Other | viarvpn_free.t.me
