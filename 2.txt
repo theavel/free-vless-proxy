@@ -1,15 +1,7 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://2fda6823-0858-41ea-8e0f-379ba64c81a5@89.223.6.151:8443?encryption=none&type=ws&security=tls&sni=bellachao.nolags.pw&alpn=http%2F1.1&path=%2Fnolags&host=bellachao.nolags.pw&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2fda6823-0858-41ea-8e0f-379ba64c81a5@89.223.6.151:8443?encryption=none&type=ws&security=tls&sni=bellachao.nolags.pw&alpn=http%2F1.1&path=%2Fnolags&host=bellachao.nolags.pw&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2fda6823-0858-41ea-8e0f-379ba64c81a5@89.223.6.151:8443?encryption=none&type=ws&security=tls&sni=bellachao.nolags.pw&alpn=http%2F1.1&path=%2Fnolags&host=bellachao.nolags.pw&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=android#🇨🇭 Швейцария | viarvpn_free.t.me
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=chrome#🇨🇭 Швейцария | viarvpn_free.t.me
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@31.177.109.7:443?type=xhttp&security=tls&encryption=none&sni=bo.unluck.quest&path=%2Fcdn%2Fd0e3e9&mode=auto&fp=firefox#🇨🇭 Швейцария | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?alpn=http%2F1.1&encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=firefox#🇪🇪 Эстония | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?alpn=http%2F1.1&encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=chrome#🇪🇪 Эстония | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?alpn=http%2F1.1&encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=ios#🇪🇪 Эстония | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?alpn=http%2F1.1&encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=safari#🇪🇪 Эстония | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=firefox#Other | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=ios#Other | viarvpn_free.t.me
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?encryption=none&host=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&security=tls&sni=31.177.111.141&type=ws&fp=qq#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=qq#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=safari#Other | viarvpn_free.t.me
+vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=edge#Other | viarvpn_free.t.me
