@@ -1,5 +1,16 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://fb897d46-5a96-5921-b989-8ebdce2bd882@213.171.26.46:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=clr.mediagenering.online&pbk=-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU&sid=2ef05ac5&spx=%2F&fp=firefox#Other | viarvpn_free.t.me
+vless://fb897d46-5a96-5921-b989-8ebdce2bd882@213.171.26.46:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=clr.mediagenering.online&pbk=-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU&sid=2ef05ac5&spx=%2F&fp=ios#Other | viarvpn_free.t.me
+vless://fb897d46-5a96-5921-b989-8ebdce2bd882@213.171.26.46:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=clr.mediagenering.online&pbk=-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU&sid=2ef05ac5&spx=%2F&fp=qq#Other | viarvpn_free.t.me
+vless://fb897d46-5a96-5921-b989-8ebdce2bd882@213.171.26.46:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=clr.mediagenering.online&pbk=-pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU&sid=2ef05ac5&spx=%2F&fp=safari#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@193.58.179.200:443?security=tls&sni=rvd-surgut.store&type=ws&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=android#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@193.58.179.200:443?security=tls&sni=rvd-surgut.store&type=ws&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=chrome#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@193.58.179.200:443?security=tls&sni=rvd-surgut.store&type=ws&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=firefox#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@193.58.179.200:443?security=tls&sni=rvd-surgut.store&type=ws&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=ios#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@193.58.179.200:443?security=tls&sni=rvd-surgut.store&type=ws&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=safari#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?encryption=none&type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=android#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?encryption=none&type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=chrome#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?encryption=none&type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=edge#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?encryption=none&type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=firefox#Other | viarvpn_free.t.me
+vless://f040d169-189a-4759-86c9-424a7dab2829@rvd-surgut.store:443?encryption=none&type=ws&security=tls&sni=rvd-surgut.store&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fsession%2FOuSCxnoGz5X4&fp=ios#Other | viarvpn_free.t.me
