@@ -1,5 +1,7 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=chrome#🇵🇱 Польша | viarvpn_free.t.me
-vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#Other | viarvpn_free.t.me
-vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=firefox#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?type=tcp&security=reality&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&flow=xtls-rprx-vision&fp=chrome#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?type=tcp&security=reality&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&flow=xtls-rprx-vision&fp=edge#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?type=tcp&security=reality&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&flow=xtls-rprx-vision&fp=firefox#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?type=tcp&security=reality&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&flow=xtls-rprx-vision&fp=ios#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?type=tcp&security=reality&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&flow=xtls-rprx-vision&fp=qq#Other | viarvpn_free.t.me

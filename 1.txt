@@ -1,5 +1,7 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=android#🇩🇪 Германия | viarvpn_free.t.me
-vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=chrome#🇩🇪 Германия | viarvpn_free.t.me
-vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=chrome#🇩🇪 Германия | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=safari#🇩🇪 Германия | viarvpn_free.t.me

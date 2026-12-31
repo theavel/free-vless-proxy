@@ -1,5 +1,7 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=ios#🇩🇪 Германия | viarvpn_free.t.me
-vless://368f7f2a-6d52-44ad-88a4-da5a8f6c29f7@94.103.90.148:8111?security=tls&sni=cascade-va304.axolab.org&alpn=http%2F1.1&type=ws&path=%2Fpilot-ws&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
-vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#🇵🇱 Польша | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@ncdxnvf.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq4a5ccf10.b-cdn.net&alpn=http%2F1.1&path=%2Ff93c3aee26e1&host=kq4a5ccf10.b-cdn.net&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@ncdxnvf.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq4a5ccf10.b-cdn.net&alpn=http%2F1.1&path=%2Ff93c3aee26e1&host=kq4a5ccf10.b-cdn.net&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@ncdxnvf.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq4a5ccf10.b-cdn.net&alpn=http%2F1.1&path=%2Ff93c3aee26e1&host=kq4a5ccf10.b-cdn.net&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@ncdxnvf.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq4a5ccf10.b-cdn.net&alpn=http%2F1.1&path=%2Ff93c3aee26e1&host=kq4a5ccf10.b-cdn.net&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
+vless://3fba5b81-980f-4f0c-b047-40c5c812396a@ncdxnvf.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq4a5ccf10.b-cdn.net&alpn=http%2F1.1&path=%2Ff93c3aee26e1&host=kq4a5ccf10.b-cdn.net&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
