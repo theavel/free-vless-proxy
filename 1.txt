@@ -1,7 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=chrome#🇩🇪 Германия | viarvpn_free.t.me
-vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=edge#🇩🇪 Германия | viarvpn_free.t.me
-vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=firefox#🇩🇪 Германия | viarvpn_free.t.me
-vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=qq#🇩🇪 Германия | viarvpn_free.t.me
-vless://3fba5b81-980f-4f0c-b047-40c5c812396a@jjqtnnm.asldhdasc.co.uk:443?type=ws&security=tls&encryption=none&sni=kq5571e305.b-cdn.net&alpn=http%2F1.1&path=%2F50995cb4618e&host=kq5571e305.b-cdn.net&fp=safari#🇩🇪 Германия | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=edge#Other | viarvpn_free.t.me
