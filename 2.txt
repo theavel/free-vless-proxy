@@ -1,15 +1,17 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://cfdece4b-8f92-42ef-a9ff-ccc48dc92125@5.101.51.142:446?flow=xtls-rprx-vision&security=reality&sni=fi.noctuservice.work&pbk=NQ__VnmQm-_2ax7umAngaDDV1ibVg6fY2c5GIVQKxnE&fp=edge#🇫🇮 Финляндия | viarvpn_free.t.me
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mdstm.com&fp=chrome#🇸🇪 Швеция | viarvpn_free.t.me
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mdstm.com&fp=edge#🇸🇪 Швеция | viarvpn_free.t.me
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mdstm.com&fp=firefox#🇸🇪 Швеция | viarvpn_free.t.me
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mdstm.com&fp=ios#🇸🇪 Швеция | viarvpn_free.t.me
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mdstm.com&fp=safari#🇸🇪 Швеция | viarvpn_free.t.me
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=chrome#🇸🇪 Швеция | viarvpn_free.t.me
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=firefox#🇸🇪 Швеция | viarvpn_free.t.me
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=ios#🇸🇪 Швеция | viarvpn_free.t.me
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=qq#🇸🇪 Швеция | viarvpn_free.t.me
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=chrome#🇸🇪 Швеция | viarvpn_free.t.me
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=edge#🇸🇪 Швеция | viarvpn_free.t.me
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=firefox#🇸🇪 Швеция | viarvpn_free.t.me
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=ios#🇸🇪 Швеция | viarvpn_free.t.me
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=safari#🇸🇪 Швеция | viarvpn_free.t.me
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=firefox#🇸🇪 Швеция | viarvpn_free.t.me
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@31.129.104.59:443?flow=xtls-rprx-vision&security=reality&sni=create.xmove-play.top&pbk=0phLeyqBMIpK2Z9I4DaU-twxiDy5mb3EOYz9jK46XSo&sid=ef067d94ef1a104b&fp=edge#🇵🇱 Польша | viarvpn_free.t.me
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@31.129.104.59:443?flow=xtls-rprx-vision&security=reality&sni=create.xmove-play.top&pbk=0phLeyqBMIpK2Z9I4DaU-twxiDy5mb3EOYz9jK46XSo&sid=ef067d94ef1a104b&fp=firefox#🇵🇱 Польша | viarvpn_free.t.me
-vless://ce14d2ec-fc18-4a8e-a541-c28e6a16a73d@31.129.104.59:443?flow=xtls-rprx-vision&security=reality&sni=create.xmove-play.top&pbk=0phLeyqBMIpK2Z9I4DaU-twxiDy5mb3EOYz9jK46XSo&sid=ef067d94ef1a104b&fp=ios#🇵🇱 Польша | viarvpn_free.t.me
+vless://693a7f2e-46f4-4dec-8bda-1bc981e7b0ad@de.axolab.org:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&sni=storage.yandexcloud.net&fp=firefox#Other | viarvpn_free.t.me
+vless://693a7f2e-46f4-4dec-8bda-1bc981e7b0ad@de.axolab.org:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&sni=storage.yandexcloud.net&fp=ios#Other | viarvpn_free.t.me
+vless://693a7f2e-46f4-4dec-8bda-1bc981e7b0ad@de.axolab.org:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&sni=storage.yandexcloud.net&fp=qq#Other | viarvpn_free.t.me
+vless://693a7f2e-46f4-4dec-8bda-1bc981e7b0ad@de.axolab.org:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&sni=storage.yandexcloud.net&fp=safari#Other | viarvpn_free.t.me
+vless://693a7f2e-46f4-4dec-8bda-1bc981e7b0ad@de.axolab.org:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&sni=storage.yandexcloud.net&fp=chrome#Other | viarvpn_free.t.me
+vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#Other | viarvpn_free.t.me
