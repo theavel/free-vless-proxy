@@ -1,13 +1,4 @@
 # profile-title: V I A R • VPN | Free
 # profile-update-interval: 1
-vless://cb67e027-6d02-4cb3-b7a8-daa89bee9d15@185.86.145.174:20004?encryption=none&flow=xtls-rprx-vision&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&security=reality&sid=f28145401b4f633a&sni=ligastavok.ru&type=raw&fp=android#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://cb67e027-6d02-4cb3-b7a8-daa89bee9d15@185.86.145.174:20004?encryption=none&flow=xtls-rprx-vision&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&security=reality&sid=f28145401b4f633a&sni=ligastavok.ru&type=raw&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?security=tls&sni=2e6cdffc.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?security=tls&sni=2e6cdffc.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?security=tls&sni=2e6cdffc.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?type=xhttp&security=tls&sni=2e6cdffc.ferrin.uk&mode=auto&encryption=none&fp=safari#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?security=tls&sni=2e6cdffc.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?type=xhttp&security=tls&sni=2e6cdffc.ferrin.uk&mode=auto&encryption=none&fp=chrome#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?type=xhttp&security=tls&sni=2e6cdffc.ferrin.uk&mode=auto&encryption=none&fp=firefox#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://2e6cdffc-e2b1-4191-a90f-1dda25837913@66.90.91.164:443?type=xhttp&security=tls&sni=2e6cdffc.ferrin.uk&mode=auto&encryption=none&fp=ios#🇳🇱 Нидерланды | viarvpn_free.t.me
-vless://1a1d0c59-47d3-45d8-8a25-f1d5db926019@85.192.34.9:443?encryption=none&security=reality&sni=cur-hetz1.lunarcheck.com&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&sid=abcd1234&flow=xtls-rprx-vision&type=tcp&fp=chrome#🇫🇮 Финляндия | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android#Other | viarvpn_free.t.me
+vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=edge#Other | viarvpn_free.t.me
